@@ -6,9 +6,9 @@
   <!-- EN: Pawn is struggling to keep above the water and is risking drowning. -->
   <STF_Drowning.description>Le personnage a du mal à rester à la surface de l'eau et risque de se noyer.</STF_Drowning.description>
   <!-- EN: initial -->
-  <STF_Drowning.stages.initial.label>initial</STF_Drowning.stages.initial.label>
+  <STF_Drowning.stages.initial.label>initiale</STF_Drowning.stages.initial.label>
   <!-- EN: serious -->
-  <STF_Drowning.stages.serious.label>sérieux</STF_Drowning.stages.serious.label>
+  <STF_Drowning.stages.serious.label>grave</STF_Drowning.stages.serious.label>
   <!-- EN: critical -->
   <STF_Drowning.stages.critical.label>critique</STF_Drowning.stages.critical.label>
 </LanguageData>

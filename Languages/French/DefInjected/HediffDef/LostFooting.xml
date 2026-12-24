@@ -4,5 +4,5 @@
   <!-- EN: lost footing -->
   <STF_LostFooting.label>perte d'équilibre</STF_LostFooting.label>
   <!-- EN: The pawn has lost their footing in the moving water and is now trying to stay afloat -->
-  <STF_LostFooting.description>Le personnage a perdu pied dans l'eau en mouvement et tente désormais de rester à flot.</STF_LostFooting.description>
+  <STF_LostFooting.description>Le personnage a perdu pied dans l'eau mouvante et tente maintenant de rester à flot.</STF_LostFooting.description>
 </LanguageData>
